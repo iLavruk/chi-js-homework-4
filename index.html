@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>JS Homework 4</title>
+    <link
+      rel="stylesheet"
+      href="./src/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <h2>Rick & Morty Characters</h2>
+
+      <div class="list">
+        <div
+          class="loading"
+          id="loading"
+        >
+          Loading…
+        </div>
+        <div id="items"></div>
+      </div>
+
+      <div
+        class="modal-window"
+        id="modal"
+      >
+        <div
+          class="modal-dialog"
+          id="modalDialog"
+        >
+          <button
+            class="modal-close"
+            id="modalCloseBtn"
+            type="button"
+          >
+            Close
+          </button>
+          <div
+            class="modal-content"
+            id="modalContent"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./src/index.js"></script>
+  </body>
+</html>
